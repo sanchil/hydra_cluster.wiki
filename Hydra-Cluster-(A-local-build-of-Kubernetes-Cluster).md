@@ -42,7 +42,7 @@ $ git checkout ubuntu
 ```
 More information on this page 
 
-[More information for Ubuntu/Bionic](../ubuntu/README.md)
+[More information for Ubuntu/Bionic](../Hydra-Cluster-(centos-8))
 
 ### For Centos 
 
@@ -59,7 +59,7 @@ $ cd hydra_cluster
 $ git checkout centos
 ```
 
-[More information for Centos/8](../centos/README.md)
+[More information for Centos/8](../Hydra-Cluster-(centos-8))
 
 ## Author
 
