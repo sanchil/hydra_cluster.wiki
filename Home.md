@@ -42,7 +42,7 @@ $ git checkout ubuntu
 ```
 More information on this page 
 
-[More information for Ubuntu/Bionic](../Hydra-Cluster-(centos-8))
+[More information for Ubuntu/Bionic](../wiki/Hydra-Cluster-(ubuntu-bionic))
 
 ### For Centos 
 
