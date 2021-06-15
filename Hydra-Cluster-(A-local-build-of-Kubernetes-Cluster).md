@@ -59,7 +59,7 @@ $ cd hydra_cluster
 $ git checkout centos
 ```
 
-[More information for Centos/8](../Hydra-Cluster-(centos-8))
+[More information for Centos/8](../wiki/Hydra-Cluster-(centos-8))
 
 ## Author
 
